@@ -1,16 +1,118 @@
-# React + Vite
+# BuildFlow 🚧
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BuildFlow is a full-stack construction management platform designed to manage **sites, inventory, workers, attendance, payments, and invoices** in real time.
 
-Currently, two official plugins are available:
+It helps construction teams streamline operations through centralized management, automated payroll calculation, and financial tracking.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 🏗 Multi-site management
+* 📦 Inventory tracking & stock management
+* 👷 Worker management
+* 📅 Attendance tracking
+* 💰 Attendance-based payment calculation
+* 🧾 PDF invoice generation
+* 🎨 Responsive UI with DaisyUI themes
+* 🌙 Dark / Light theme support
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+### Frontend
+
+* React.js
+* TailwindCSS
+* DaisyUI
+* Axios
+* React Icons
+
+### Backend
+
+* Node.js
+* Express.js
+* MongoDB
+* Mongoose
+* JWT Authentication
+* PDFKit
+
+---
+
+# ⚙️ Setup
+
+## Clone Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/buildflow.git
+cd buildflow
+```
+
+---
+
+## Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create `.env`
+
+```env
+PORT=5000
+MONGO_URI=mongodb://127.0.0.1:27017/buildflow
+JWT_SECRET=your_secret_key
+```
+
+Run backend:
+
+```bash
+npm run dev
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+# 🚀 Workflow
+
+1. Create / select site
+2. Add inventory & workers
+3. Mark attendance
+4. Generate payments automatically
+5. Download invoice PDFs
+
+---
+
+# 📌 Highlights
+
+* Multi-site architecture
+* Real-time inventory management
+* Automated wage calculation
+* Financial workflow automation
+* Responsive modern UI
+
+---
+
+# 📸 Future Improvements
+
+* Dashboard analytics
+* AI-based forecasting
+* QR/Barcode inventory system
+* Cloud deployment
+
+---
+
+# 🌟 BuildFlow
+
+> Smart Construction Management Platform 🚧

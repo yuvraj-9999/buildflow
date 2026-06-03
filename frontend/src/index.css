@@ -1,4 +1,24 @@
 @import "tailwindcss";
+
+/* =========================================================
+   DaisyUI v5 — Curated theme list (must match ThemeToggle)
+   Only these 4 themes are supported and tested.
+   lofi is the default (--default flag)
+   dark is used for prefers-color-scheme: dark
+   ========================================================= */
 @plugin "daisyui" {
-  themes: light, dark, corporate, business, bumblebee, emerald, retro, lofi, wireframe;
+  themes: lofi --default, corporate, dark --prefersdark, nord;
+}
+
+/* =========================================================
+   Smooth theme transitions across all elements
+   ========================================================= */
+*,
+*::before,
+*::after {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
 }

@@ -1,4 +1,7 @@
 import Site from "../models/Site.js";
+import Worker from "../models/Worker.js";
+import Inventory from "../models/Inventory.js";
+import Payment from "../models/Payment.js";
 
 export const createSite = async (req, res) => {
     try {
@@ -114,6 +117,11 @@ export const getSiteSummary = async (req, res) => {
       });
     }
 
+    // Get counts for workers, materials, and pending payments
+    const workersCount = await Worker.countDocuments({ site: req.params.id });
+    const materialsCount = await Inventory.countDocuments({ site: req.params.id });
+    const pendingPaymentsCount = await Payment.countDocuments({ site: req.params.id, status: "pending" });
+
     const remaining = site.budget - site.spent;
 
     const percentUsed =
@@ -124,6 +132,9 @@ export const getSiteSummary = async (req, res) => {
       spent: site.spent,
       remaining,
       percentUsed: Number(percentUsed.toFixed(2)),
+      workers: workersCount,
+      materials: materialsCount,
+      pendingPayments: pendingPaymentsCount,
     });
   } catch (error) {
     res.status(500).json({

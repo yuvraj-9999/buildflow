@@ -152,6 +152,8 @@ export const getWorkingDays = async (req, res) => {
             absentDays,
             totalDays: records.length,
             totalAmount,
+            wageType: worker.wageType,
+            wage: worker.wage,
         });
 
     } catch (error) {
